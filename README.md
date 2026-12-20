@@ -1,6 +1,6 @@
 # ProyectoFinalPythonPro
 
-- Un Chat Bot de Discord -
+UN CHAT BOT DE DISCORD:
 
 Funciones del Bot
 1. Un bot que clasifique el tipo de desechos que se le muestra en una foto
