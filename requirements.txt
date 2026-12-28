@@ -1,0 +1,6 @@
+requests==2.34.2
+discord==2.3.2
+tf_Keras==2.22.0
+h5py==3.14.0
+numpy==2.4.6
+nest-asyncio==1.6.0
